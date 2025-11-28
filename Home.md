@@ -1,5 +1,3 @@
-//[airline-fleetmanager](index.md)
-
 # airline-fleetmanager
 
 ## Packages
