@@ -1,7 +1,13 @@
-# Airline Fleet Manager App #
-## Background ##
+//[airline-fleetmanager](index.md)
 
-This is a Kotlin console app created for the purposes of an assignment in my Software Development Tools module. The Airline Fleet Manager app is a menu driven console app, features will be added over time.
+# airline-fleetmanager
 
-## Features ##
-- Skeleton app at present with future features added later.
+## Packages
+
+| Name |
+|---|
+| [[root]](airline-fleetmanager/[root]/index.md) |
+| [controllers](airline-fleetmanager/controllers/index.md) |
+| [models](airline-fleetmanager/models/index.md) |
+| [persistence](airline-fleetmanager/persistence/index.md) |
+| [utils](airline-fleetmanager/utils/index.md) |
